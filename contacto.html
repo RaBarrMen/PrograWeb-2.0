@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de contacto de la Red de Investigadores">
+    <meta name="author" content="Rafa">
+    <meta name="keywords" content="Rafa PrograWeb Contacto, investigadores TecNM">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="encabezado">Red de investigación</h1>
+    </header>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="miembros.html">Miembros</a></li>
+                <li><a href="investigacion.html">Investigación</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>        
+        <form action="enviar_mensaje.html" method="post" class="formulario-contacto">
+            <h1>Contacto</h1>
+            <div class="form-group">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Ej. Juan Pérez" required minlength="5"
+                    maxlength="50">
+            </div>
+
+            <div class="form-group">
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" name="correo" id="correo" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="tipo">Tipo de comentario:</label>
+                <select name="tipo" id="tipo" required>
+                    <option value="" disabled selected>Seleccione una opción</option>
+                    <option value="comentario">Comentario</option>
+                    <option value="queja">Queja</option>
+                    <option value="inscripcion">Inscripción</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea name="mensaje" id="mensaje" rows="5" placeholder="Escriba aquí su mensaje..."
+                    required></textarea>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="btn">Enviar</button>
+                <button type="reset" class="btn-secondary">Limpiar</button>
+            </div>
+            <p class="info-contacto">
+                📞 Tel: <a href="tel:+524613282598">461 328 2598</a><br>
+                📧 Email: <a href="mailto:21031439@itcelaya.edu.mx">21031439@itcelaya.edu.mx</a>
+            </p>
+        </form>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2025 Red de Investigadores - TecNM</p>
+    </footer>
+</body>
+
+</html>
